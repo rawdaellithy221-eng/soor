@@ -31,6 +31,21 @@ class AppLocalizationsEn extends AppLocalizations {
   String get chats => 'Chats';
 
   @override
+  String get notifications => 'Notifications';
+
+  @override
+  String get today => 'Today';
+
+  @override
+  String get yesterday => 'Yesterday';
+
+  @override
+  String get requestAcceptedNotification => 'Request Accepted Successfully';
+
+  @override
+  String get guardOnTheWay => 'The guard is on the way to you';
+
+  @override
   String get policy => 'Terms and Conditions';
 
   @override

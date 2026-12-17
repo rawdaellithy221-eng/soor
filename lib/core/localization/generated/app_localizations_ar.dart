@@ -31,6 +31,21 @@ class AppLocalizationsAr extends AppLocalizations {
   String get chats => 'المحادثات';
 
   @override
+  String get notifications => 'الإشعارات';
+
+  @override
+  String get today => 'اليوم';
+
+  @override
+  String get yesterday => 'أمس';
+
+  @override
+  String get requestAcceptedNotification => 'تم قبول الطلب بنجاح';
+
+  @override
+  String get guardOnTheWay => 'الحارس في طريقه إليك';
+
+  @override
   String get policy => 'الشروط و الاحكام';
 
   @override

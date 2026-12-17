@@ -140,6 +140,36 @@ abstract class AppLocalizations {
   /// **'المحادثات'**
   String get chats;
 
+  /// No description provided for @notifications.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإشعارات'**
+  String get notifications;
+
+  /// No description provided for @today.
+  ///
+  /// In ar, this message translates to:
+  /// **'اليوم'**
+  String get today;
+
+  /// No description provided for @yesterday.
+  ///
+  /// In ar, this message translates to:
+  /// **'أمس'**
+  String get yesterday;
+
+  /// No description provided for @requestAcceptedNotification.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم قبول الطلب بنجاح'**
+  String get requestAcceptedNotification;
+
+  /// No description provided for @guardOnTheWay.
+  ///
+  /// In ar, this message translates to:
+  /// **'الحارس في طريقه إليك'**
+  String get guardOnTheWay;
+
   /// No description provided for @policy.
   ///
   /// In ar, this message translates to:

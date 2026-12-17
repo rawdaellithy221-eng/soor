@@ -33,7 +33,7 @@ class HomeScreen extends StatelessWidget {
                 children: [
                   Padding(
                     padding: const .only(right: 20, left: 10, top: 10),
-                    child: _AppBarCustom(),
+                    child: _AppBarCustom(context),
                   ),
                   Expanded(
                     child: SingleChildScrollView(
@@ -190,7 +190,7 @@ class HomeScreen extends StatelessWidget {
     );
   }
 
-  Widget _AppBarCustom() {
+  Widget _AppBarCustom(BuildContext context) {
     return Row(
       mainAxisAlignment: .start,
       children: [
@@ -198,7 +198,7 @@ class HomeScreen extends StatelessWidget {
         Spacer(),
         IconButton(
           iconSize: 25,
-          onPressed: () {},
+          onPressed: () => context.push(AppRouter.notifications),
           icon: Icon(Icons.notifications_none),
           color: AppColors.text,
         ),

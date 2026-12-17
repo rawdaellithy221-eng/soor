@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "216900918164",
+    "project_id": "soor-d0e85",
+    "storage_bucket": "soor-d0e85.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:216900918164:android:2255bd6fbb2d9687b98d81",
+        "android_client_info": {
+          "package_name": "com.example.soor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgVINGYTYngcMYTlzCJ3mQy3I1qc8ivwQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

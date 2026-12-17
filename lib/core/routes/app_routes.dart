@@ -12,6 +12,7 @@ import 'package:soor/features/more/view/screens/account_screen.dart';
 import 'package:soor/features/more/view/screens/policy_screen.dart';
 import 'package:soor/features/more/view/screens/all_chats_screen.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:soor/features/notification/view/screens/notification_screen.dart';
 
 import '../../features/addDetails/view/screens/add_details_screen.dart';
 import '../../features/auth/view/screens/forgetPassword_screen.dart';
@@ -44,6 +45,7 @@ class AppRouter {
   static const String account = '/account';
   static const String policy = '/policy';
   static const String chats = '/chats';
+  static const String notifications = '/notifications';
   static const String location = '/location';
   static const String confirmLocation = '/confirmlocation';
   static const String addDetails = '/addDetails';
@@ -106,6 +108,10 @@ class AppRouter {
       ),
       GoRoute(path: policy, builder: (context, state) => const PolicyScreen()),
       GoRoute(path: chats, builder: (context, state) => const AllChatsScreen()),
+      GoRoute(
+        path: notifications,
+        builder: (context, state) => const NotificationScreen(),
+      ),
       GoRoute(
         path: location,
         builder: (context, state) => const locationScreen(),
